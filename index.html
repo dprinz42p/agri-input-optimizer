@@ -39,4 +39,17 @@ input,select{width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:
 <div class="kpi light" style="margin-top:12px"><div class="kpi-lbl">Mineral &amp; Vitamin Premix (5% Fixed)</div><div class="kpi-val" id="f_mkg">50 kg</div><div class="kpi-sub">Bone meal, oyster shell, salt &amp; lysine/methionine</div></div>
 </div></div></div><script>
 function calcFeed(){const s=document.getElementById('sym').value,b=parseFloat(document.getElementById('batch').value)||0,tcp=parseFloat(document.getElementById('target_cp').value)||19,cg=parseFloat(document.getElementById('c_grain').value)||0,cp=parseFloat(document.getElementById('c_prot').value)||0,cm=parseFloat(document.getElementById('c_pre').value)||0;const baseBatch=b*0.95;const adjCp=tcp/0.95;const pShare=Math.min(1,Math.max(0,(adjCp-9)/(44-9)));const gShare=1-pShare;const gKg=baseBatch*gShare,pKg=baseBatch*pShare,mKg=b*0.05;const total=(gKg*cg)+(pKg*cp)+(mKg*cm);document.getElementById('f_cost').textContent=s+Math.round(total).toLocaleString();document.getElementById('f_perkg').textContent=s+(b>0?(total/b).toFixed(2):'0.00')+' per kg';document.getElementById('f_cp').textContent=tcp.toFixed(1)+'% CP';document.getElementById('f_gkg').textContent=Math.round(gKg)+' kg';document.getElementById('f_gpct').textContent=(b>0?(gKg/b*100).toFixed(1):0)+'% of batch';document.getElementById('f_pkg').textContent=Math.round(pKg)+' kg';document.getElementById('f_ppct').textContent=(b>0?(pKg/b*100).toFixed(1):0)+'% of batch';document.getElementById('f_mkg').textContent=Math.round(mKg)+' kg';}calcFeed();
-</script></body></html>
+</script>
+<!-- NEXUS_MONETIZATION_HOOK -->
+<div style="max-width:760px;margin:28px auto;padding:20px;background:#0f172a;color:#f8fafc;border-radius:14px;border:1px solid #334155;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <div style="font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#2dd4bf;margin-bottom:6px">Nexus Labs &bull; Business &amp; Custom Tools</div>
+  <h3 style="margin:0 0 6px;font-size:18px;color:#fff">Want This Calculator Branded on Your Website?</h3>
+  <p style="margin:0 0 14px;font-size:13px;color:#cbd5e1;line-height:1.5">We customize this tool with your company logo, Naira pricing, and instant WhatsApp quote checkout (<strong>&#8358;25,000 one-time</strong>)&mdash;or compile your own custom formula in seconds.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <a href="https://github.io/contact.html?plan=whitelabel-25k" style="background:#fbbf24;color:#0f172a;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:13px">License For Your Business (&#8358;25,000) &rarr;</a>
+    <a href="https://onrender.com" target="_blank" rel="noopener" style="background:#14b8a6;color:#0f172a;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:13px">Compile Custom Formula (&#8358;2,500) &rarr;</a>
+    <a href="https://github.io/" style="background:#334155;color:#f8fafc;font-weight:600;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:13px">All 15 Calculators</a>
+  </div>
+</div>
+
+</body></html>
